@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(test:*)",
+      "Bash(cat:*)",
+      "Bash(npm run dev:*)",
+      "Bash(php artisan config:clear:*)",
+      "Bash(php artisan:*)",
+      "Bash(php artisan view:clear:*)",
+      "Bash(curl:*)",
+      "Bash(composer dev:*)",
+      "Bash(start cmd /c \"php artisan serve\")",
+      "Bash(composer:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "WebSearch"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
